@@ -57,7 +57,7 @@ python -m pytest tests/ -v
 │   ├── predict.py          # Inference layer (loads pipeline, validates input)
 │   └── risk.py             # Risk tier classification and focus area detection
 ├── models/
-│   └── final_pipeline.joblib   # Trained sklearn Pipeline (required for deployment)
+│   └── final_pipeline.joblib   # Trained sklearn Pipeline 
 ├── data/raw/
 │   └── car_insurance.csv       # Source dataset (10,000 records)
 ├── notebooks/              # EDA and modeling scripts (01 through 07)
